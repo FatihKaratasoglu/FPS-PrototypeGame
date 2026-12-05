@@ -136,3 +136,13 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Third-party assets - redistribution rights pending
+/Assets/Weapons/
+/Assets/Weapons.meta
+/Assets/Characters/
+/Assets/Characters.meta
+/Assets/Animations/Rifle/
+/Assets/Animations/Rifle.meta
+/Assets/Animations/Pistol/
+/Assets/Animations/Pistol.meta
